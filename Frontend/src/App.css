@@ -1,0 +1,211 @@
+/* * {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1rem;
+}
+
+main .left,
+main .right {
+  height: 100%;
+  flex-basis: 50%;
+  border-radius: 0.7rem;
+}
+
+main .left {
+  background-color: #000000;
+  position: relative;
+}
+
+.left .code,
+.code pre,
+.code pre code {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  border-radius: 0.7rem;
+  overflow-y:auto;
+  background-color: #0c0c0c;
+}
+
+.right pre {
+  overflow-x: auto;
+  white-space: pre;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.right code {
+  display: block;
+  min-width: max-content;
+}
+
+main .left .review {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  background-color: rgb(219, 219, 255);
+  color: #000000;
+  padding: 0.5rem 2rem;
+  font-weight: 500;
+  cursor: pointer;
+  user-select: none;
+  border-radius: 0.7rem;
+}
+
+
+main .right {
+  background-color: #343434;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  overflow: auto;
+}
+
+.buttons{
+  margin-top:10px;
+  display:flex;
+  gap:10px;
+}
+
+.buttons button{
+  padding:8px 14px;
+  border:none;
+  border-radius:6px;
+  background:#2f80ed;
+  color:white;
+  cursor:pointer;
+  font-size:14px;
+}
+
+.buttons button:hover{
+  background:#1c5ed6;
+} */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html,body,#root{
+  width:100%;
+  min-height:100vh;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* MAIN LAYOUT */
+
+main{
+  width:100%;
+  min-height:100vh;
+  padding:20px;
+  display:flex;
+  gap:20px;
+}
+
+/* LEFT PANEL */
+
+.left{
+  width:50%;
+  background:#000;
+  border-radius:10px;
+  padding:10px;
+}
+
+/* CODE EDITOR */
+
+.code{
+  width:100%;
+  min-height:500px;
+  max-height:75vh;
+  overflow:auto;
+  background:#0c0c0c;
+  border-radius:10px;
+}
+
+/* react-simple-code-editor fix */
+
+.code textarea{
+  outline:none;
+  overflow:auto !important;
+  min-height:100%;
+  color:white;
+}
+
+/* prevent wrapping */
+
+.code pre{
+  white-space:pre;
+}
+
+.code pre,
+.code pre code{
+  margin:0;
+}
+
+/* BUTTON AREA */
+
+.buttons{
+  margin-top:40px;
+  display:flex;
+  gap:10px;
+}
+
+/* BUTTON STYLE */
+
+.buttons button{
+  padding:10px 16px;
+  border:none;
+  border-radius:6px;
+  background:#2f80ed;
+  color:white;
+  cursor:pointer;
+  font-size:14px;
+}
+
+.buttons button:hover{
+  background:#1c5ed6;
+}
+
+/* RIGHT PANEL */
+
+.right{
+  width:50%;
+  background:#343434;
+  border-radius:10px;
+  padding:20px;
+  font-size:18px;
+  color:white;
+  max-height:100vh;
+  overflow-y:auto;
+}
+
+/* CODE BLOCK IN RESPONSE */
+
+.right pre{
+  overflow-x:auto;
+  padding:10px;
+  border-radius:8px;
+  background:#1e1e1e;
+}
+
+/* prevent line wrap */
+
+.right code{
+  display:block;
+  min-width:max-content;
+}
