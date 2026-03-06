@@ -25,7 +25,7 @@ function App() {
     try {
 
       const response = await axios.post(
-        "http://localhost:3000/ai/get-review",
+        "https://ai-code-reviewer-7yrr.onrender.com/ai/get-review",
         {
           code: code,
           type: type
