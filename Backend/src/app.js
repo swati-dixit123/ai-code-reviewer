@@ -8,10 +8,10 @@ app.use(cors());
 app.use(express.json());//if we use req.body
 
 
-app.get("/",(req,res)=>
-{
-   res.send("hello world");
-});
+// app.get("/",(req,res)=>
+// {
+//    res.send("hello world");
+// });
 
 app.use('/ai',aiRoutes);
 
